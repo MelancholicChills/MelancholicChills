@@ -1,3 +1,13 @@
-<p> work in progress  <3 </p>
- <p align="left">
-<img width="auto" height="300" alt="Avengers_ Doomsday Confirms Its First 6 Funko Pops_" src="https://github.com/user-attachments/assets/d5a7a18c-5905-4f23-9be7-e26599889dc7" />
+<table>
+  <tr>
+    <td width="45%" align="center" valign="middle">
+      <img src="your-left-image-url.jpg" width="250" alt="Profile picture" />
+    </td>
+    <td width="55%" align="center" valign="middle">
+      <h3>@ Your Name's Github</h3>
+      <p>✦ pronouns 〰️ bio text !</p>
+      <p>Your favorite quote or subtitle</p>
+      <!-- Put your badges or second image right here! -->
+      <img src="https://shields.io" alt="Badge" />
+    </td>
+  </tr>
