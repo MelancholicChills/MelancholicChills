@@ -8,6 +8,7 @@
       <h3> Melancholy .</h3>
       <p>✦ She/They  〰️ Yelena Belova, Kagami Tsurugi, & Michael Olise kin.</p>
       <p> ❝ ɪ ɢᴏᴛ ɪᴛ ᴏɴ ꜱᴀʟᴇ. ❞ </p>
-      <img width="auto" height="100" alt="download (3)" src="https://github.com/user-attachments/assets/70ab2a43-b445-4f8e-bb9f-ed5fdaf17348" />
+      <img width="auto" height="200" alt="early yelena theme ok i love yelena" src="https://github.com/user-attachments/assets/c7b391ec-d87c-4d42-8d3e-ef60fa31ea0a" />
+
    </td>
   </tr>
