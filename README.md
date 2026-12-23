@@ -7,8 +7,6 @@
     <td width="55%" align="center" valign="middle">
       <h3> Melancholy .</h3>
       <p>✦ She/They  〰️ Yelena Belova, Kagami Tsurugi, & Michael Olise kin.</p>
-      <p>Your favorite quote or subtitle</p>
-   
-      <img src="https://shields.io" alt="Badge" />
-    </td>
+      <p> ❝ ɪ ɢᴏᴛ ɪᴛ ᴏɴ ꜱᴀʟᴇ. ❞ </p>
+   </td>
   </tr>
