@@ -20,10 +20,10 @@
   <tr>
     <td width="45%" align="center" valign="middle">
    <img width="736" height="auto" alt="early yelena theme ok i love yelena" src="https://github.com/user-attachments/assets/e4113c33-9e48-49c0-b45c-8d80ca39cd7f" />
-
+</td>
 <p align="center">
   <a href="https://straw.page">
-    <img src="lilies-button.png" alt="Visit my StrawPage" width="140">
+    <img src="(https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/ioipiuat5xh5rpir9j9b)" alt="Visit my StrawPage" width="140">
   </a>
 </p>
 
