@@ -22,7 +22,7 @@
    </td>
     <td width="55%" align="center" valign="middle">
       <h3>https://brntfries.straw.page/ </h3>
- <img width="100" height="auto" alt="Sheena ringo logo" src="https://github.com/user-attachments/assets/1cc25b24-5678-4d4f-adda-0ba00cb20ec5" />
+ <img width="auto" height="100" alt="Sheena ringo logo" src="https://github.com/user-attachments/assets/1cc25b24-5678-4d4f-adda-0ba00cb20ec5" />
 
 
    </td>
