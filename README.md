@@ -21,12 +21,7 @@
     <td width="45%" align="center" valign="middle">
    <img width="736" height="auto" alt="early yelena theme ok i love yelena" src="https://github.com/user-attachments/assets/e4113c33-9e48-49c0-b45c-8d80ca39cd7f" />
 </td>
-<a href="https://brntfries.straw.page/" target="_blank">
-  <img
-    src= <img width="150" height="auto" alt="977140450423192272" src="https://github.com/user-attachments/assets/41f32b60-a758-4bd4-9fa1-e5f22d814532" />
-  />
-</a>
-
+    <p>https://brntfries.straw.page/</p>
    </td>
   </tr>
 <table/>
