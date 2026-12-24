@@ -30,4 +30,5 @@
   </tr>
   <table/>
     
-[![Spotify Now Playing](https://kittinanx.com)](https://open.spotify.com)
+<img width="auto" height="300" alt="722968546439615763" src="https://github.com/user-attachments/assets/777ae247-4d84-4347-8dd9-75634b29ace5" />
+
