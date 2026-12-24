@@ -21,9 +21,7 @@
 
    </td>
     <td width="55%" align="center" valign="middle">
-      <h3> ⌣ 𝑀𝑒𝓁 .</h3>
-      <p> ✸.  ⌣     𝒮𝒽𝑒/𝒯𝒽𝑒𝓎  /  𝒴𝑒𝓁𝑒𝓃𝒶 𝐵𝑒𝓁𝑜𝓋𝒶, 𝒦𝒶𝑔𝒶𝓂𝒾 𝒯𝓈𝓊𝓇𝓊𝑔𝒾, & 𝑀𝒾𝒸𝒽𝒶𝑒𝓁 𝒪𝓁𝒾𝓈𝑒 𝓀𝒾𝓃. .✸</p>
-      <p> ❝ ɪ ɢᴏᴛ ɪᴛ ᴏɴ ꜱᴀʟᴇ. ❞ </p>
+      <h3>https://brntfries.straw.page/ </h3>
   <img  width="100" align="center" src="https://github.com/user-attachments/assets/e05bbcb2-1fcb-44c7-a2c1-4eb77aa8b1bc" />
 
    </td>
