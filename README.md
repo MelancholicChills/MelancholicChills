@@ -14,8 +14,9 @@
    </td>
   </tr>
 <table/>
- <img width="100%" height="400" alt="Untitled design" src="https://github.com/user-attachments/assets/421384e6-c21a-4f9d-875b-319087c2bba3" />
-  <tr>
+ <img width="735" height="auto" alt="733383120551210560" src="https://github.com/user-attachments/assets/26ef10e5-09cb-408c-b5e0-c8f2ce734ca1" />
+
+ <tr>
     <td width="45%" align="center" valign="middle">
    <img width="auto" height="600" alt="early yelena theme ok i love yelena" src="https://github.com/user-attachments/assets/e2fbbec8-c035-4d10-be02-c0efc1c4c391" />
 
