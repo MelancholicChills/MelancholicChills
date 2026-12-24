@@ -14,21 +14,3 @@
    </td>
   </tr>
 <table/>
- <img width="100%" height="auto" alt="733383120551210560" src="https://github.com/user-attachments/assets/26ef10e5-09cb-408c-b5e0-c8f2ce734ca1" />
-
- <tr>
-    <td width="45%" align="center" valign="middle">
-   <img width="auto" height="600" alt="early yelena theme ok i love yelena" src="https://github.com/user-attachments/assets/e2fbbec8-c035-4d10-be02-c0efc1c4c391" />
-
-   </td>
-    <td width="55%" align="center" valign="middle">
-      <h3> ⌣ https://brntfries.straw.page/  ⌣ </h3>
- <img width="auto" height="100" alt="Sheena ringo logo" src="https://github.com/user-attachments/assets/1cc25b24-5678-4d4f-adda-0ba00cb20ec5" />
-
-
-   </td>
-  </tr>
-  <table/>
-    <div align="center">
-<img width="auto" height="100" alt="722968546439615763" src="https://github.com/user-attachments/assets/777ae247-4d84-4347-8dd9-75634b29ace5" />
-
