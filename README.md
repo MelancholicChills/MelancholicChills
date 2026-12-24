@@ -23,7 +23,7 @@
 </td>
 <p align="center">
   <a href="https://straw.page">
-    <img src="(https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/ioipiuat5xh5rpir9j9b)" alt="Visit my StrawPage" width="140">
+    <img src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/ioipiuat5xh5rpir9j9b" alt="Visit my StrawPage" width="140">
   </a>
 </p>
 
