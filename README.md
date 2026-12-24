@@ -21,10 +21,11 @@
     <td width="45%" align="center" valign="middle">
    <img width="736" height="auto" alt="early yelena theme ok i love yelena" src="https://github.com/user-attachments/assets/e4113c33-9e48-49c0-b45c-8d80ca39cd7f" />
 
-   </td>
-    <a href="https://brntfries.straw.page/">
-  <img "https://github.com/user-attachments/assets/94162074-a624-4f75-acf6-bd0d5ef08ea0" alt="Visit my StrawPage" width="150">
-</a>
+<p align="center">
+  <a href="https://straw.page">
+    <img src="lilies-button.png" alt="Visit my StrawPage" width="140">
+  </a>
+</p>
 
    </td>
   </tr>
