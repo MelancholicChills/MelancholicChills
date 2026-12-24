@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="45%" align="center" valign="middle">
-     <img width="736" height="736" alt="THUNDERBOLTS_" src="https://github.com/user-attachments/assets/cc181ccd-d58d-45d0-b6f9-09a21bc81818" />
+    <img width="auto" height="600" alt="cutiora-pfp-border-night-sky-constellations-20261223-205621" src="https://github.com/user-attachments/assets/0eb5ba0a-8f9d-49e2-9ec9-f2d73bc7c42e" />
 
    </td>
     <td width="55%" align="center" valign="middle">
