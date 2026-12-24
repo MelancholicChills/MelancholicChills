@@ -24,4 +24,4 @@
     <p>https://brntfries.straw.page/</p>
    </td>
   </tr>
-<table/>
+
