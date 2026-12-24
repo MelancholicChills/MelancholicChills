@@ -28,3 +28,6 @@
 
    </td>
   </tr>
+  <table/>
+    
+[![Spotify Now Playing](https://kittinanx.com)](https://open.spotify.com)
