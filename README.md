@@ -22,11 +22,9 @@
    <img width="736" height="auto" alt="early yelena theme ok i love yelena" src="https://github.com/user-attachments/assets/e4113c33-9e48-49c0-b45c-8d80ca39cd7f" />
 
    </td>
-    <td width="55%" align="center" valign="middle">
-      <h3> ⌣ 𝑀𝑒𝓁 .</h3>
-      <p> ✸.  ⌣     𝒮𝒽𝑒/𝒯𝒽𝑒𝓎  /  𝒴𝑒𝓁𝑒𝓃𝒶 𝐵𝑒𝓁𝑜𝓋𝒶, 𝒦𝒶𝑔𝒶𝓂𝒾 𝒯𝓈𝓊𝓇𝓊𝑔𝒾, & 𝑀𝒾𝒸𝒽𝒶𝑒𝓁 𝒪𝓁𝒾𝓈𝑒 𝓀𝒾𝓃. .✸</p>
-      <p> ❝ ɪ ɢᴏᴛ ɪᴛ ᴏɴ ꜱᴀʟᴇ. ❞ </p>
-  <img  width="100" align="center" src="https://github.com/user-attachments/assets/e05bbcb2-1fcb-44c7-a2c1-4eb77aa8b1bc" />
+    <a href="https://brntfries.straw.page/">
+  <img "https://github.com/user-attachments/assets/94162074-a624-4f75-acf6-bd0d5ef08ea0" alt="Visit my StrawPage" width="150">
+</a>
 
    </td>
   </tr>
