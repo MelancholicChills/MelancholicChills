@@ -14,5 +14,5 @@
    </td>
   </tr>
 <table/>
- <img height="100%"  alt="Untitled design" src="https://github.com/user-attachments/assets/421384e6-c21a-4f9d-875b-319087c2bba3" />
+ <img width="100%" height="180" alt="Untitled design" src="https://github.com/user-attachments/assets/421384e6-c21a-4f9d-875b-319087c2bba3" />
 
